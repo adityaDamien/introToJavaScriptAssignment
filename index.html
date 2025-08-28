@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <label>What language was created to add interactivity to the Web? <input class="lang" type="text"></label>
+</body>
+<script> 
+
+var awnser = document.querySelector('.lang');
+awnser.addEventListener('focusout',
+
+            (event) => { alert(awnser.value) });
+ 
+var codeLibrary = 
+prompt 
+("pick a code library, react, vue, jquery"); 
+alert(codeLibrary); 
+
+
+    
+</script>
+</html>
